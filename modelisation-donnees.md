@@ -229,8 +229,8 @@ erDiagram
     ANIMAL ||--o{ PRISE_ALIMENTAIRE : concerne
     UTILISATEUR ||--o{ PRISE_ALIMENTAIRE : saisit
     UTILISATEUR o|--o{ AVIS : modere
-    HABITAT o|--o{ IMAGE : illustre
-    ANIMAL o|--o{ IMAGE : illustre
+    HABITAT o|--|{ IMAGE : illustre
+    ANIMAL o|--|{ IMAGE : illustre
 
     ROLE {
         int role_id PK
